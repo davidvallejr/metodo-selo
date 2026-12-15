@@ -1,0 +1,11 @@
+{
+  "name": "metodo-selo",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Método S.E.L.O.: página do método e acompanhamento dos problemas por consultor",
+  "scripts": {
+    "test": "node --test testes/regras.test.js",
+    "dev": "node testes/simular.js"
+  },
+  "engines": { "node": ">=20" }
+}

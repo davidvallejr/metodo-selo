@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+.env*
+# cópias dos casos reais não entram no repositório
+dados/
+*.csv
+*.xlsx
